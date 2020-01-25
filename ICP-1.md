@@ -7,6 +7,7 @@ The goal was to analyze a circuit and administer the fix. The end product is to 
 Connected the circuit as was provided. We realized the button was never sending input to the arduino, so the lights behaved unexpectedly. We connected the missing wire such that button could send a signal. Then we tweaked the lights and delays such that they behaved like a traffic light.
 
 ![](https://github.com/lvolkmann/cs-490-iot/blob/master/ICP-1/Documenation/IDE.JPG)
+![](https://github.com/lvolkmann/cs-490-iot/blob/master/ICP-1/Documenation/Annotation%202020-01-24%20195003.png)
 
 # Conclusion
 
