@@ -2,6 +2,7 @@
 
 ## Team Links
 [Zakari](https://github.com/aaz000966/CS5590-IOT/wiki)
+[Hari]()
 
 
 
