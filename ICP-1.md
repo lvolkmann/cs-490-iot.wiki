@@ -11,3 +11,6 @@ Connected the circuit as was provided. We realized the button was never sending 
 We learned:
 * Some basics regarding the Arduino IDE
 * Gained exposure with general Arduino Environment
+
+# Video
+https://www.youtube.com/watch?v=Cj0IJxfrAWA&feature=youtu.be
