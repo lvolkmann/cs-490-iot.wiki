@@ -8,8 +8,3 @@
 
 
 [Tricia](https://github.com/plfoley10/IoT-Robotics/wiki)
-
-
-
-
-## [ICP-1](https://github.com/lvolkmann/cs-490-iot/wiki/ICP-1)
