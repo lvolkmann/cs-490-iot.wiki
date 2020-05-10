@@ -33,8 +33,7 @@ The first step was to connect all the sensors with Arduino Yun REV2 and make sur
 ![](https://github.com/hbyadav/IOT/blob/master/Lab2/Documents/ckt_6.JPG)
 
 # Video
-Light, Temperature and Weather Sensor Video  
-https://youtu.be/LRNOWx4hgHE
+https://youtu.be/4Vld4Eu7M8M
 
 # Circuit Diagrams    
 ![](https://github.com/hbyadav/IOT/blob/master/Lab2/Documents/CircuitDiagram.png)
